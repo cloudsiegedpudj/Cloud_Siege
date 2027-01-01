@@ -11,6 +11,8 @@ Two teams play across a simulated AWS "cloud" for a hotel booking platform:
 
 Everything is free and local: the "cloud" is a Python state object (no real AWS calls, no network scanning, no exploit code), and the optional LLM players run through [Ollama](https://ollama.com).
 
+The build plan and the task breakdown for both team members live in [ROADMAP.md](ROADMAP.md).
+
 ## Milestones
 
 - [x] M0 — Scaffold: repo layout, Python packages, Vite + React + TS frontend
