@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CloudSiege
+runs/
+node_modules/
+.env.*.local
+*.tsbuildinfo
